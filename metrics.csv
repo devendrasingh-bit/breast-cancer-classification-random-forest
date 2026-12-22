@@ -1,0 +1,9 @@
+Evaluation Metric,Score,Percentage
+Accuracy,0.964912,96.490000
+Precision,0.975000,97.500000
+Recall (Sensitivity),0.928571,92.860000
+Specificity,0.986111,98.610000
+F1-Score,0.951220,95.120000
+Balanced Accuracy,0.957341,95.730000
+ROC-AUC,0.995701,99.570000
+Error Rate,0.035088,3.510000
